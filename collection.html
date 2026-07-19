@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | RUVANIQ Luxury</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="luxury-nav">
+        <div class="nav-container">
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <div class="nav-logo">
+                <a href="index.html" class="logo-text">RUVANIQ</a>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="collection.html" class="active">New Arrivals</a>
+                <a href="collection.html">Ready to Wear</a>
+                <a href="collection.html">Luxury Pret</a>
+                <a href="collection.html">Festive Edit</a>
+                <a href="sale.html">Sale</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></button>
+                <button aria-label="Account"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></button>
+                <button class="cart-count" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg><span class="badge">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">New Arrivals</a>
+        <a href="collection.html">Ready to Wear</a>
+        <a href="collection.html">Luxury Pret</a>
+        <a href="collection.html">Festive Edit</a>
+        <a href="sale.html">Sale</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <main>
+        <!-- Collection Hero -->
+        <section class="collection-hero reveal">
+            <div class="hero-bg">
+                <img src="assets/images/collection_rtw.png" alt="Collection Banner">
+            </div>
+            <div class="hero-content">
+                <span class="label text-gold mb-2">Explore</span>
+                <h1>New Arrivals</h1>
+                <p class="subtitle text-ivory">Discover the latest additions to our luxury portfolio, featuring exquisite craftsmanship and modern silhouettes.</p>
+            </div>
+        </section>
+
+        <!-- Collection Body -->
+        <section class="collection-body section--dark">
+            <div class="container container--wide">
+                
+                <button class="btn btn-secondary mobile-filter-toggle">Show Filters</button>
+                
+                <div class="collection-layout">
+                    <!-- Filters -->
+                    <aside class="filter-sidebar">
+                        <div class="filter-header">
+                            <h3>Filters</h3>
+                            <button class="btn-text">Clear All</button>
+                        </div>
+                        
+                        <div class="filter-group open">
+                            <h4>Category <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></h4>
+                            <div class="filter-options">
+                                <label class="filter-option"><input type="checkbox"> Ready to Wear</label>
+                                <label class="filter-option"><input type="checkbox"> Luxury Pret</label>
+                                <label class="filter-option"><input type="checkbox"> Festive Edit</label>
+                                <label class="filter-option"><input type="checkbox"> Unstitched</label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group open">
+                            <h4>Price <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></h4>
+                            <div class="filter-options">
+                                <div class="price-range">
+                                    <input type="number" placeholder="Min" min="0">
+                                    <span>to</span>
+                                    <input type="number" placeholder="Max" min="0">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group open">
+                            <h4>Size <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></h4>
+                            <div class="filter-options">
+                                <label class="filter-option"><input type="checkbox"> XS</label>
+                                <label class="filter-option"><input type="checkbox"> S</label>
+                                <label class="filter-option"><input type="checkbox"> M</label>
+                                <label class="filter-option"><input type="checkbox"> L</label>
+                                <label class="filter-option"><input type="checkbox"> XL</label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group open">
+                            <h4>Color <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></h4>
+                            <div class="filter-options">
+                                <label class="filter-option"><input type="checkbox"> Ivory & Gold</label>
+                                <label class="filter-option"><input type="checkbox"> Emerald Green</label>
+                                <label class="filter-option"><input type="checkbox"> Ruby Red</label>
+                                <label class="filter-option"><input type="checkbox"> Midnight Black</label>
+                                <label class="filter-option"><input type="checkbox"> Dusty Rose</label>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Product Grid Area -->
+                    <div class="collection-content">
+                        <div class="sort-bar reveal">
+                            <div class="results-count">Showing 1-12 of 36 products</div>
+                            <div class="sort-select">
+                                <select>
+                                    <option>Featured</option>
+                                    <option>Newest Arrivals</option>
+                                    <option>Price: Low to High</option>
+                                    <option>Price: High to Low</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="collection-products-grid stagger-children">
+                            <!-- Product 1 -->
+                            <div class="product-card reveal">
+                                <div class="product-badge product-badge--new">New</div>
+                                <div class="product-image">
+                                    <img src="assets/images/product_1.png" alt="Product" loading="lazy">
+                                    <img src="assets/images/hero_model.png" class="hover-img" alt="Product Hover" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Ivory Gold Embroidered Kurta</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 18,500</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Product 2 -->
+                            <div class="product-card reveal">
+                                <div class="product-image">
+                                    <img src="assets/images/collection_pret.png" alt="Product" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Emerald Zardozi Formal</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 45,000</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Product 3 -->
+                            <div class="product-card reveal">
+                                <div class="product-image">
+                                    <img src="assets/images/collection_rtw.png" alt="Product" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Terracotta Contemporary Suit</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 12,900</span></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 4 -->
+                            <div class="product-card reveal">
+                                <div class="product-image">
+                                    <img src="assets/images/collection_festive.png" alt="Product" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Ruby Festive Ensemble</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 35,000</span></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 5 -->
+                            <div class="product-card reveal">
+                                <div class="product-image">
+                                    <img src="assets/images/hero_model.png" alt="Product" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Signature Ivory Chiffon Suit</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 22,000</span></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 6 -->
+                            <div class="product-card reveal">
+                                <div class="product-image">
+                                    <img src="assets/images/collection_new.png" alt="Product" loading="lazy">
+                                    <div class="quick-actions">
+                                        <a href="product.html" class="btn btn-dark">Quick View</a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <a href="product.html"><h4 class="product-name">Beige Minimalist Kurta</h4></a>
+                                    <div class="product-price"><span class="price-current">Rs. 9,500</span></div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="text-center mt-5 reveal">
+                            <button class="btn btn-secondary">Load More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="luxury-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">RUVANIQ</div>
+                    <p class="footer-tagline">Crafted to captivate. Luxury pret and festive fashion for the woman who dresses with presence, elegance, and confidence.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="collection.html">New Arrivals</a></li>
+                        <li><a href="collection.html">Luxury Pret</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Customer Care</h5>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RUVANIQ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
