@@ -1,38 +1,70 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | RUVANIQ</title>
-  <meta name="description" content="Contact RUVANIQ customer care for sizing, styling, WhatsApp inquiries, and order support.">
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .contact-page {
+            padding: 10rem 0 6rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        .contact-form input, .contact-form textarea {
+            background: var(--clr-obsidian-light);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            color: var(--clr-ivory);
+            padding: 1rem;
+            font-family: var(--font-sans);
+        }
+        .contact-form textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header"><div class="container nav"><nav class="nav-links" aria-label="Primary navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></nav><a class="brand" href="./index.html">RUVANIQ</a><div class="nav-actions"><a href="./about.html">About</a><a class="active" href="./contact.html">Contact</a><button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
-  <nav class="mobile-menu" data-mobile-menu aria-label="Mobile navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./product.html">Product</a><a href="./sale.html">Sale</a><a href="./about.html">About</a><a class="active" href="./contact.html">Contact</a></nav>
-  <main>
-    <section class="page-hero"><div class="container reveal"><span class="eyebrow">Customer Care</span><h1>Contact</h1><p class="lead">For sizing, styling, dispatch, or custom finish questions, the RUVANIQ care team can guide you before you order.</p></div></section>
-    <section class="section">
-      <div class="container contact-layout">
-        <form class="info-card reveal" data-static-form>
-          <div class="form-grid">
-            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" autocomplete="tel"></div>
-            <div class="field"><label for="topic">Topic</label><select id="topic" name="topic"><option>Sizing</option><option>Order inquiry</option><option>Custom styling</option></select></div>
-            <div class="field full"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
-          </div>
-          <p style="margin: 18px 0;" data-form-message></p>
-          <button class="btn gold" type="submit">Send Message</button>
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html">New Arrivals</a>
+            <a href="./sale.html">Sale</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html" class="active">Contact</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <main class="container contact-page">
+        <h1 class="heading-lg text-center">Get in Touch</h1>
+        <p class="text-center" style="color: var(--clr-gray); margin-top: 1rem;">For inquiries, bespoke orders, or styling advice, our dedicated team is here to assist you.</p>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-gold">Send Message</button>
         </form>
-        <aside class="reveal">
-          <div class="info-card"><span class="eyebrow">WhatsApp</span><h3>Personal Styling Support</h3><p>Share your event date, preferred colors, and size for quick recommendations.</p><p><a class="btn whatsapp" href="https://wa.me/923000000000" target="_blank" rel="noopener">Open WhatsApp</a></p></div>
-          <div class="info-card"><span class="eyebrow">Hours</span><p>Monday to Saturday, 11:00 AM to 7:00 PM Pakistan time.</p><p>care@ruvaniq.com</p></div>
-        </aside>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="./index.html">RUVANIQ</a><p>Luxury Pakistani womenswear shaped by craft and restraint.</p></div><div><h3>Shop</h3><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></div><div><h3>Brand</h3><a href="./about.html">About</a><a href="./contact.html">Contact</a></div><div><h3>Care</h3><p>WhatsApp: +92 300 0000000</p></div></div></footer>
-  <script src="./js/main.js"></script>
+
+        <div style="margin-top: 4rem; text-align: center;">
+            <p>Or reach us directly via WhatsApp for immediate assistance:</p>
+            <a href="#" class="btn btn-outline" style="margin-top: 1rem;">Chat on WhatsApp</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>

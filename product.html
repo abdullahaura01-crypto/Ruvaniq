@@ -1,49 +1,101 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ivory Gold Kurta | RUVANIQ</title>
-  <meta name="description" content="Ivory Gold Embroidered Kurta by RUVANIQ, a luxury Pakistani pret piece with hand embellishment.">
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahra Velvet Suit | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .product-page {
+            padding: 10rem 0 6rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .product-gallery img {
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+        .size-selector {
+            display: flex;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .size-btn {
+            border: 1px solid var(--clr-gray);
+            background: transparent;
+            color: var(--clr-ivory);
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+        }
+        .size-btn:hover, .size-btn.active {
+            border-color: var(--clr-gold);
+            color: var(--clr-gold);
+        }
+        .action-btns {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 900px) {
+            .product-page { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header"><div class="container nav"><nav class="nav-links" aria-label="Primary navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></nav><a class="brand" href="./index.html">RUVANIQ</a><div class="nav-actions"><a href="./about.html">About</a><a href="./contact.html">Contact</a><button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
-  <nav class="mobile-menu" data-mobile-menu aria-label="Mobile navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a class="active" href="./product.html">Product</a><a href="./sale.html">Sale</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
-  <main>
-    <section class="section">
-      <div class="container product-layout">
-        <div class="reveal">
-          <div class="gallery-main"><img data-gallery-main src="./assets/images/product_1.png" alt="Ivory gold embroidered kurta main view"></div>
-          <div class="thumbs" aria-label="Product image gallery">
-            <button class="active" type="button" data-gallery-thumb><img src="./assets/images/product_1.png" data-full="./assets/images/product_1.png" alt="Ivory gold embroidered kurta main view"></button>
-            <button type="button" data-gallery-thumb><img src="./assets/images/hero_model.png" data-full="./assets/images/hero_model.png" alt="Ivory gold kurta worn by model"></button>
-            <button type="button" data-gallery-thumb><img src="./assets/images/collection_pret.png" data-full="./assets/images/collection_pret.png" alt="Luxury pret embroidery detail"></button>
-            <button type="button" data-gallery-thumb><img src="./assets/images/collection_rtw.png" data-full="./assets/images/collection_rtw.png" alt="Ready to wear styling reference"></button>
-          </div>
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html">New Arrivals</a>
+            <a href="./collection.html">Ready to Wear</a>
+            <a href="./collection.html">Luxury Pret</a>
+            <a href="./collection.html">Festive Edit</a>
+            <a href="./sale.html">Sale</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
         </div>
-        <div class="product-detail reveal">
-          <span class="eyebrow">Luxury Pret</span>
-          <h1>Ivory Gold Embroidered Kurta</h1>
-          <p class="price">PKR 18,500</p>
-          <p class="lead">An ivory lawn silk kurta with antique gold embroidery, finished for Eid mornings, intimate dinners, and refined daytime occasions.</p>
-          <label>Size</label>
-          <div class="option-row" data-option-group><button type="button">XS</button><button class="active" type="button">S</button><button type="button">M</button><button type="button">L</button><button type="button">XL</button></div>
-          <label>Finish</label>
-          <div class="option-row" data-option-group><button class="active" type="button">Ivory</button><button type="button">Custom</button></div>
-          <div class="hero-actions"><button class="btn gold" type="button">Add to Cart</button><a class="btn whatsapp" href="https://wa.me/923000000000" target="_blank" rel="noopener">WhatsApp Inquiry</a></div>
-          <ul class="detail-list">
-            <li>Fabric: lawn silk with embroidered organza finishing</li>
-            <li>Includes: shirt and trouser. Dupatta styling available on request</li>
-            <li>Care: dry clean recommended</li>
-            <li>Delivery: 5 to 7 working days in Pakistan</li>
-          </ul>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <main class="container product-page">
+        <div class="product-gallery">
+            <img src="./assets/images/product-1a.jpg" alt="Zahra Velvet Suit" onerror="this.src='https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&q=80&w=800';">
+            <img src="./assets/images/product-1b.jpg" alt="Detail" onerror="this.src='https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&q=80&w=800';">
         </div>
-      </div>
-    </section>
-    <section class="section alt"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Complete the Wardrobe</span><h2>Related Pieces</h2></div></div><div class="grid four"><article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_festive.png" alt="Ruby festive ensemble"></a><div class="product-info"><h3>Ruby Festive</h3><span class="price">PKR 32,000</span></div></article><article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_pret.png" alt="Emerald zardozi formal"></a><div class="product-info"><h3>Emerald Zardozi</h3><span class="price">PKR 28,900</span></div></article><article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_rtw.png" alt="Terracotta suit"></a><div class="product-info"><h3>Terracotta Suit</h3><span class="price">PKR 14,800</span></div></article><article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_new.png" alt="Beige minimalist kurta"></a><div class="product-info"><h3>Beige Minimalist</h3><span class="price">PKR 12,500</span></div></article></div></div></section>
-  </main>
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="./index.html">RUVANIQ</a><p>Luxury Pakistani womenswear shaped by craft and restraint.</p></div><div><h3>Shop</h3><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></div><div><h3>Brand</h3><a href="./about.html">About</a><a href="./contact.html">Contact</a></div><div><h3>Care</h3><p>care@ruvaniq.com</p></div></div></footer>
-  <script src="./js/main.js"></script>
+        <div class="product-info">
+            <h1 class="heading-lg">Zahra Velvet Suit</h1>
+            <p class="heading-md text-gold" style="margin-bottom: 2rem;">Rs. 24,500</p>
+            <p style="color: var(--clr-gray); margin-bottom: 2rem;">Exquisitely crafted velvet suit featuring intricate antique gold handwork on the neckline and borders. A masterpiece for evening festivities.</p>
+            
+            <div>
+                <p>Size</p>
+                <div class="size-selector">
+                    <button class="size-btn">S</button>
+                    <button class="size-btn">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+                </div>
+            </div>
+
+            <div class="action-btns">
+                <button class="btn btn-gold" style="width: 100%;">Add to Cart</button>
+                <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">Inquire on WhatsApp</a>
+            </div>
+            
+            <div style="margin-top: 3rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem;">
+                <p><strong>Fabric Details:</strong> Premium Micro Velvet</p>
+                <p><strong>Delivery:</strong> 3-5 Working Days</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>

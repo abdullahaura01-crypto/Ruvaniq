@@ -1,48 +1,89 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | RUVANIQ</title>
-  <meta name="description" content="Learn about RUVANIQ, a luxury Pakistani women's fashion brand focused on craft, elegance, and modern eastern silhouettes.">
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .about-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&q=80&w=1200') no-center center/cover;
+            position: relative;
+        }
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(10,10,10,0.7);
+        }
+        .about-hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .story-section {
+            padding: 8rem 0;
+        }
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .story-img {
+            width: 100%;
+            height: auto;
+        }
+        @media (max-width: 768px) {
+            .story-grid { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <nav class="nav-links" aria-label="Primary navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></nav>
-      <a class="brand" href="./index.html">RUVANIQ</a>
-      <div class="nav-actions"><a href="./about.html">About</a><a href="./contact.html">Contact</a><button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
-    </div>
-  </header>
-  <nav class="mobile-menu" data-mobile-menu aria-label="Mobile navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./product.html">Product</a><a href="./sale.html">Sale</a><a class="active" href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
-  <main>
-    <section class="page-hero">
-      <div class="container reveal"><span class="eyebrow">Our Story</span><h1>Luxury with Memory</h1><p class="lead">RUVANIQ is a Pakistani womenswear house shaped by heirloom craft, modern restraint, and garments made for meaningful occasions.</p></div>
-    </section>
-    <section class="section">
-      <div class="container story-band">
-        <img class="reveal" src="./assets/images/hero_model.png" alt="RUVANIQ model wearing signature couture">
-        <div class="story-copy reveal">
-          <span class="eyebrow">Identity</span>
-          <h2>Rooted in Pakistan, edited for now</h2>
-          <p>Our language is eastern, feminine, and polished. We work with antique gold accents, considered embroideries, and silhouettes that let the wearer feel composed rather than costumed.</p>
-          <p>Every piece begins with fabric movement and proportion, then receives surface work only where it strengthens the whole garment.</p>
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html">New Arrivals</a>
+            <a href="./collection.html">Ready to Wear</a>
+            <a href="./collection.html">Luxury Pret</a>
+            <a href="./collection.html">Festive Edit</a>
+            <a href="./sale.html">Sale</a>
+            <a href="./about.html" class="active">About</a>
+            <a href="./contact.html">Contact</a>
         </div>
-      </div>
-    </section>
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head reveal"><div><span class="eyebrow">Craft</span><h2>The Atelier View</h2></div><p>RUVANIQ treats detail as architecture: neckline, border, sleeve, and drape must all serve the same mood.</p></div>
-        <div class="grid three">
-          <article class="info-card reveal"><h3>Material</h3><p>Soft lawn silk, organza, chiffon, and textured cottons selected for drape and comfort.</p></article>
-          <article class="info-card reveal"><h3>Embroidery</h3><p>Zari, resham, sequins, and beadwork placed with restraint for a luminous finish.</p></article>
-          <article class="info-card reveal"><h3>Fit</h3><p>Clean shoulder lines, graceful lengths, and styling that feels current across ages.</p></article>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <header class="about-hero">
+        <div class="about-hero-content">
+            <h1 class="heading-lg">Our Story</h1>
+            <p class="text-gold" style="letter-spacing: 0.1em; text-transform: uppercase;">A legacy of elegance</p>
         </div>
-      </div>
+    </header>
+
+    <section class="container story-section">
+        <div class="story-grid">
+            <div>
+                <h2 class="heading-md" style="margin-bottom: 2rem;">Desi Heritage Meets Modern Elegance</h2>
+                <p style="color: var(--clr-gray); margin-bottom: 1.5rem;">RUVANIQ was born from a desire to bridge the gap between traditional Pakistani craftsmanship and modern, cinematic elegance. We believe that what you wear is a reflection of your inner strength and grace.</p>
+                <p style="color: var(--clr-gray);">Every piece in our collection is thoughtfully designed to empower women who dress with presence and confidence, offering them silhouettes that are as powerful as they are beautiful.</p>
+            </div>
+            <div>
+                <img src="./assets/images/about-1.jpg" alt="Craftsmanship" class="story-img" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=800';">
+            </div>
+        </div>
     </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="./index.html">RUVANIQ</a><p>Luxury Pakistani womenswear shaped by craft and restraint.</p></div><div><h3>Shop</h3><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></div><div><h3>Brand</h3><a href="./about.html">About</a><a href="./contact.html">Contact</a></div><div><h3>Care</h3><p>care@ruvaniq.com</p></div></div></footer>
-  <script src="./js/main.js"></script>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>

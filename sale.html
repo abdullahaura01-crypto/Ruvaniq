@@ -1,29 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sale | RUVANIQ</title>
-  <meta name="description" content="Shop selected RUVANIQ luxury Pakistani womenswear pieces in an elegant limited sale edit.">
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .sale-hero {
+            background-color: var(--clr-gold-dark);
+            color: var(--clr-obsidian);
+            padding: 10rem 0 4rem;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header"><div class="container nav"><nav class="nav-links" aria-label="Primary navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a class="active" href="./sale.html">Sale</a></nav><a class="brand" href="./index.html">RUVANIQ</a><div class="nav-actions"><a href="./about.html">About</a><a href="./contact.html">Contact</a><button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
-  <nav class="mobile-menu" data-mobile-menu aria-label="Mobile navigation"><a href="./index.html">Home</a><a href="./collection.html">Collection</a><a href="./product.html">Product</a><a class="active" href="./sale.html">Sale</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
-  <main>
-    <section class="page-hero"><div class="container reveal"><span class="eyebrow">Limited Edit</span><h1>Private Sale</h1><p class="lead">A restrained selection of past-season luxury pieces, offered with the same RUVANIQ care and finish.</p></div></section>
-    <section class="section">
-      <div class="container">
-        <div class="sale-banner reveal"><span class="eyebrow">Selected Styles</span><h2>Up to 25% Off</h2><p class="lead">Elegant pricing on limited sizes, without compromising the premium mood of the collection.</p></div>
-        <div class="grid three">
-          <article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_festive.png" alt="Ruby festive ensemble on sale"><span class="product-badge">Sale</span></a><div class="product-info"><h3>Ruby Festive</h3><p>Festive formal</p><span class="price">PKR 24,000</span><span class="old-price">PKR 32,000</span></div></article>
-          <article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_new.png" alt="Beige minimalist kurta on sale"><span class="product-badge">Sale</span></a><div class="product-info"><h3>Beige Minimalist</h3><p>Ready to wear</p><span class="price">PKR 9,900</span><span class="old-price">PKR 12,500</span></div></article>
-          <article class="product-card reveal"><a class="product-media" href="./product.html"><img src="./assets/images/collection_rtw.png" alt="Terracotta contemporary suit on sale"><span class="product-badge">Sale</span></a><div class="product-info"><h3>Terracotta Suit</h3><p>Ready to wear</p><span class="price">PKR 11,900</span><span class="old-price">PKR 14,800</span></div></article>
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html">New Arrivals</a>
+            <a href="./sale.html" class="active">Sale</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
         </div>
-      </div>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <header class="sale-hero">
+        <h1 class="heading-lg">End of Season Event</h1>
+        <p>Exceptional pieces at exclusive prices.</p>
+    </header>
+
+    <section class="container" style="padding: 6rem 0;">
+        <div class="product-grid">
+            <a href="./product.html" class="product-card">
+                <div class="product-img-wrap">
+                    <img src="./assets/images/product-4a.jpg" alt="Meher Suit Set" onerror="this.src='https://images.unsplash.com/photo-1583391733958-65e2820c41b8?auto=format&fit=crop&q=80&w=400';">
+                </div>
+                <h3 class="product-title">Meher Suit Set</h3>
+                <p class="product-price"><span style="text-decoration: line-through; color: var(--clr-gray); margin-right: 0.5rem;">Rs. 28,500</span>Rs. 21,500</p>
+            </a>
+            <!-- More products can be added here -->
+        </div>
     </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="./index.html">RUVANIQ</a><p>Luxury Pakistani womenswear shaped by craft and restraint.</p></div><div><h3>Shop</h3><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></div><div><h3>Brand</h3><a href="./about.html">About</a><a href="./contact.html">Contact</a></div><div><h3>Care</h3><p>care@ruvaniq.com</p></div></div></footer>
-  <script src="./js/main.js"></script>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>

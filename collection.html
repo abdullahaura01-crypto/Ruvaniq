@@ -1,40 +1,118 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Collection | RUVANIQ</title>
-  <meta name="description" content="Shop RUVANIQ luxury Pakistani pret, ready to wear, and festive womenswear.">
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .collection-header {
+            padding: 12rem 0 4rem;
+            text-align: center;
+            background: var(--clr-obsidian-light);
+        }
+        .filter-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 2rem 0;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+            margin-bottom: 3rem;
+        }
+        .filter-options select {
+            background: transparent;
+            color: var(--clr-ivory);
+            border: 1px solid var(--clr-gray);
+            padding: 0.5rem 1rem;
+            margin-right: 1rem;
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header"><div class="container nav"><nav class="nav-links" aria-label="Primary navigation"><a href="./index.html">Home</a><a class="active" href="./collection.html">Collection</a><a href="./sale.html">Sale</a></nav><a class="brand" href="./index.html">RUVANIQ</a><div class="nav-actions"><a href="./about.html">About</a><a href="./contact.html">Contact</a><button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
-  <nav class="mobile-menu" data-mobile-menu aria-label="Mobile navigation"><a href="./index.html">Home</a><a class="active" href="./collection.html">Collection</a><a href="./product.html">Product</a><a href="./sale.html">Sale</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
-  <main>
-    <section class="page-hero"><div class="container reveal"><span class="eyebrow">The Edit</span><h1>Collection</h1><p class="lead">Luxury pret, ready to wear, and festive ensembles with polished eastern detail.</p></div></section>
-    <section class="section">
-      <div class="container">
-        <div class="toolbar reveal">
-          <div class="filter-group" aria-label="Product filters">
-            <button class="filter-btn active" type="button" data-filter="all">All</button>
-            <button class="filter-btn" type="button" data-filter="pret">Luxury Pret</button>
-            <button class="filter-btn" type="button" data-filter="rtw">Ready to Wear</button>
-            <button class="filter-btn" type="button" data-filter="festive">Festive</button>
-          </div>
-          <label><span class="eyebrow">Sort</span><select data-sort><option value="low">Price low to high</option><option value="high">Price high to low</option></select></label>
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html" class="active">New Arrivals</a>
+            <a href="./collection.html">Ready to Wear</a>
+            <a href="./collection.html">Luxury Pret</a>
+            <a href="./collection.html">Festive Edit</a>
+            <a href="./sale.html">Sale</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
         </div>
-        <div class="grid four" data-product-grid>
-          <article class="product-card reveal" data-category="pret" data-price="18500"><a class="product-media" href="./product.html"><img src="./assets/images/product_1.png" alt="Ivory gold embroidered kurta"><span class="product-badge">New</span></a><div class="product-info"><h3>Ivory Gold Kurta</h3><p>Luxury pret</p><span class="price">PKR 18,500</span></div></article>
-          <article class="product-card reveal" data-category="festive" data-price="32000"><a class="product-media" href="./product.html"><img src="./assets/images/collection_festive.png" alt="Ruby festive ensemble"></a><div class="product-info"><h3>Ruby Festive</h3><p>Festive formal</p><span class="price">PKR 32,000</span></div></article>
-          <article class="product-card reveal" data-category="pret" data-price="28900"><a class="product-media" href="./product.html"><img src="./assets/images/collection_pret.png" alt="Emerald zardozi formal"></a><div class="product-info"><h3>Emerald Zardozi</h3><p>Luxury pret</p><span class="price">PKR 28,900</span></div></article>
-          <article class="product-card reveal" data-category="rtw" data-price="14800"><a class="product-media" href="./product.html"><img src="./assets/images/collection_rtw.png" alt="Terracotta contemporary suit"></a><div class="product-info"><h3>Terracotta Suit</h3><p>Ready to wear</p><span class="price">PKR 14,800</span></div></article>
-          <article class="product-card reveal" data-category="rtw" data-price="12500"><a class="product-media" href="./product.html"><img src="./assets/images/collection_new.png" alt="Beige minimalist kurta"></a><div class="product-info"><h3>Beige Minimalist</h3><p>Ready to wear</p><span class="price">PKR 12,500</span></div></article>
-          <article class="product-card reveal" data-category="festive" data-price="34500"><a class="product-media" href="./product.html"><img src="./assets/images/hero_model.png" alt="Signature ivory chiffon suit"></a><div class="product-info"><h3>Ivory Chiffon</h3><p>Festive formal</p><span class="price">PKR 34,500</span></div></article>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <header class="collection-header">
+        <div class="container">
+            <h1 class="heading-lg">Luxury Pret</h1>
+            <p style="color: var(--clr-gray); max-width: 600px; margin: 1rem auto 0;">Curated everyday elegance designed for the modern woman.</p>
         </div>
-      </div>
+    </header>
+
+    <section class="container" style="padding-bottom: 8rem;">
+        <div class="filter-bar">
+            <div class="filter-options">
+                <select>
+                    <option>All Sizes</option>
+                    <option>Small</option>
+                    <option>Medium</option>
+                    <option>Large</option>
+                </select>
+                <select>
+                    <option>Color</option>
+                    <option>Obsidian</option>
+                    <option>Gold</option>
+                    <option>Ivory</option>
+                </select>
+            </div>
+            <div>
+                <select>
+                    <option>Sort by: Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <!-- Products -->
+            <a href="./product.html" class="product-card">
+                <div class="product-img-wrap">
+                    <img src="./assets/images/product-1a.jpg" alt="Zahra Velvet Suit" onerror="this.src='https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&q=80&w=400';">
+                </div>
+                <h3 class="product-title">Zahra Velvet Suit</h3>
+                <p class="product-price">Rs. 24,500</p>
+            </a>
+            <a href="./product.html" class="product-card">
+                <div class="product-img-wrap">
+                    <img src="./assets/images/product-2a.jpg" alt="Noor Silk Kurta" onerror="this.src='https://images.unsplash.com/photo-1621815153683-16788db3ec35?auto=format&fit=crop&q=80&w=400';">
+                </div>
+                <h3 class="product-title">Noor Silk Kurta</h3>
+                <p class="product-price">Rs. 18,900</p>
+            </a>
+            <a href="./product.html" class="product-card">
+                <div class="product-img-wrap">
+                    <img src="./assets/images/product-3a.jpg" alt="Aayat Festive Gown" onerror="this.src='https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&q=80&w=400';">
+                </div>
+                <h3 class="product-title">Aayat Festive Gown</h3>
+                <p class="product-price">Rs. 42,000</p>
+            </a>
+            <a href="./product.html" class="product-card">
+                <div class="product-img-wrap">
+                    <img src="./assets/images/product-4a.jpg" alt="Meher Suit Set" onerror="this.src='https://images.unsplash.com/photo-1583391733958-65e2820c41b8?auto=format&fit=crop&q=80&w=400';">
+                </div>
+                <h3 class="product-title">Meher Suit Set</h3>
+                <p class="product-price">Rs. 28,500</p>
+            </a>
+        </div>
     </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="./index.html">RUVANIQ</a><p>Luxury Pakistani womenswear shaped by craft and restraint.</p></div><div><h3>Shop</h3><a href="./collection.html">Collection</a><a href="./sale.html">Sale</a></div><div><h3>Brand</h3><a href="./about.html">About</a><a href="./contact.html">Contact</a></div><div><h3>Care</h3><p>WhatsApp: +92 300 0000000</p></div></div></footer>
-  <script src="./js/main.js"></script>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>

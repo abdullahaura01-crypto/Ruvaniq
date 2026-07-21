@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | RUVANIQ</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script>
+        // Redirect logic for GitHub Pages subpath navigation if needed
+        const path = window.location.pathname;
+        if(path.includes('/Ruvaniq/') && !path.endsWith('.html') && path !== '/Ruvaniq/') {
+            // Might be a clean URL attempt, typically not needed if we link to .html directly
+        }
+    </script>
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+    <nav class="navbar scrolled">
+        <a href="./index.html" class="nav-brand">RUVANIQ</a>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./collection.html">New Arrivals</a>
+            <a href="./sale.html">Sale</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container flex-center" style="flex-grow: 1; text-align: center; flex-direction: column;">
+        <h1 class="heading-lg text-gold">404</h1>
+        <h2 class="heading-md">Page Not Found</h2>
+        <p style="color: var(--clr-gray); margin: 2rem 0;">The page you are looking for doesn't exist or has been moved.</p>
+        <a href="./index.html" class="btn btn-gold">Return to Home</a>
+    </main>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 RUVANIQ. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+</body>
+</html>
